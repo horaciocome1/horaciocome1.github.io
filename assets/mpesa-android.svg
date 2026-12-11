@@ -1,19 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
-  <title id="title">M-Pesa Android engineering at WIT Software</title>
-  <desc id="desc">Kotlin and Java feature development in electronic identity verification, device management, and lending. The products served over two million users during 2021 to 2023.</desc>
-  <rect width="1200" height="630" fill="#101b15"/>
-  <path d="M0 50H1200M0 150H1200M0 250H1200M0 350H1200M0 450H1200M0 550H1200M100 0V630M300 0V630M500 0V630M700 0V630M900 0V630M1100 0V630" stroke="#1b2b21"/>
-  <g font-family="Arial, sans-serif">
-    <text x="60" y="77" font-size="24" fill="#94edb0" letter-spacing="3">FINTECH / ANDROID DELIVERY</text>
-    <text x="60" y="145" font-size="54" font-weight="700" fill="#ecf0ed">M-Pesa Android</text>
-    <rect x="60" y="201" width="1080" height="86" rx="10" fill="#1b3324" stroke="#94edb0"/>
-    <text x="600" y="255" font-size="34" font-weight="700" fill="#94edb0" text-anchor="middle">Kotlin + Java</text>
-    <path d="M600 287V325M220 325H980M220 325V351M600 325V351M980 325V351" stroke="#496452" stroke-width="2" fill="none"/>
-    <g fill="#101512" stroke="#3b5142"><rect x="60" y="351" width="320" height="92" rx="10"/><rect x="440" y="351" width="320" height="92" rx="10"/><rect x="820" y="351" width="320" height="92" rx="10"/></g>
-    <g fill="#ecf0ed" font-size="27" text-anchor="middle"><text x="220" y="405">Identity / eKYC</text><text x="600" y="405">Device management</text><text x="980" y="405">Loan applications</text></g>
-    <text x="60" y="490" font-size="24" fill="#b4c3b9">MVVM · repositories · Coroutines · networking · local data</text>
-    <text x="60" y="554" font-size="42" font-weight="700" fill="#94edb0">2M+ users</text>
-    <text x="360" y="550" font-size="25" fill="#b4c3b9">Product reach during 2021–2023</text>
-    <text x="60" y="597" font-size="20" fill="#b4c3b9">Horácio Comé · Software Engineer at WIT Software</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 600 315" role="img" aria-labelledby="title desc">
+  <title id="title">M-Pesa Android identity verification</title>
+  <desc id="desc">A conceptual identity verification flow. The customer provides identity details in the Android app, which submits a request for an identity check.</desc>
+  <rect width="600" height="315" fill="#101b15"/>
+  <g stroke="#365143" fill="#14251c" stroke-width="2">
+    <rect x="14" y="14" width="232" height="287" rx="8"/>
+    <rect x="354" y="14" width="232" height="287" rx="8"/>
+  </g>
+  <g fill="none" stroke="#a9daba" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="89" y="68" width="82" height="120" rx="10"/>
+    <path d="M113 69v8h34v-8"/>
+    <circle cx="130" cy="111" r="13"/>
+    <path d="M109 145c2-20 40-20 42 0zM118 172h24"/>
+    <path d="M447 80h-16v101h78V80h-16"/>
+    <rect x="450" y="73" width="40" height="16" rx="6"/>
+    <path d="M447 113h44m-44 17h27m-26 21 9 9 20-23"/>
+    <path d="M235 122h126m-12-12 12 12-12 12" stroke="#94edb0"/>
+  </g>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="130" y="49" fill="#94edb0" font-weight="700" font-size="24">Android app</text>
+    <text x="470" y="49" fill="#94edb0" font-weight="700" font-size="24">Verification</text>
+    <text x="300" y="156" fill="#c4d2c9" font-size="23">Request</text>
+    <g fill="#ecf0ed" font-size="30">
+      <text x="130" y="235">Enter identity</text>
+      <text x="130" y="272">details</text>
+      <text x="470" y="235">Check</text>
+      <text x="470" y="272">identity</text>
+    </g>
   </g>
 </svg>
