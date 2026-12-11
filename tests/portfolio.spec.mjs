@@ -14,8 +14,11 @@ test('shows the complete portfolio and direct work/contact actions', async ({ pa
 	await expect(page.getByRole('link', { name: 'View my work', exact: true })).toHaveAttribute('href', '#work');
 	await expect(page.getByRole('link', { name: 'Email me', exact: true })).toHaveAttribute('href', 'mailto:mail@horacioco.me');
 	await expect(page.locator('.project-card')).toHaveCount(2);
-	await expect(page.locator('.proof-strip')).toContainText('2021–2023');
-	await expect(page.locator('.proof-strip')).toContainText('FY25');
+	const truevue = page.getByRole('article', { name: 'TrueVUE Cloud', exact: true });
+	await expect(truevue).toContainText('about 90 of 100 migration changes in FY25');
+	const mpesa = page.getByRole('article', { name: 'M-Pesa Android', exact: true });
+	await expect(mpesa).toContainText('over 2 million users across five markets');
+	await expect(mpesa).toContainText('Aug 2021–Dec 2023');
 });
 
 test('native navigation preserves browser Back and Forward', async ({ page }) => {
@@ -77,8 +80,10 @@ test('CV download serves a real PDF alongside the accessible online version', as
 	expect(response.ok()).toBe(true);
 	expect(response.headers()['content-type']).toContain('application/pdf');
 	expect((await response.body()).subarray(0, 5).toString()).toBe('%PDF-');
-	await page.goto('/resume/');
-	await expect(page.getByRole('heading', { name: 'Professional experience' })).toBeVisible();
+	await page.locator('#about').getByRole('link', { name: 'Read CV', exact: true }).click();
+	await expect(page).toHaveURL(/\/resume\/$/);
+	const sections = page.getByRole('heading', { level: 2 });
+	await expect(sections).toHaveText(['Profile', 'Professional experience', 'Technical skills', 'Education']);
 	await expect(page.locator('main')).toContainText('Jan 2024–present');
 });
 
@@ -177,7 +182,11 @@ test.describe('responsive layout', () => {
 			expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 			const email = page.getByRole('link', { name: 'Email me', exact: true });
 			const box = await email.boundingBox();
-			if (width === 390) expect(box.y + box.height).toBeLessThan(height);
+			if (width === 390) {
+				expect(box.y + box.height).toBeLessThan(height);
+				const firstProject = await page.locator('#truevue-title').boundingBox();
+				expect(firstProject.y + firstProject.height).toBeLessThan(height);
+			}
 			await page.locator('#contact').scrollIntoViewIfNeeded();
 			const headerEmail = page.getByRole('link', { name: 'Email Horácio', exact: true });
 			const headerBox = await headerEmail.boundingBox();

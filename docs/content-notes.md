@@ -1,6 +1,6 @@
 # Portfolio content notes
 
-Content refreshed on 3 November 2026 using the supplied `Horacio_Come_Senior_Android_Engineer_CV.docx` and the existing portfolio.
+Content revised on 11 December 2026 using the supplied `Horacio_Come_Senior_Android_Engineer_CV.docx` and the existing portfolio.
 
 ## Resume facts
 
@@ -15,7 +15,7 @@ Content refreshed on 3 November 2026 using the supplied `Horacio_Come_Senior_And
 - M-Pesa products serving over 2 million users during that period; feature work included eKYC, device management, and loan applications.
 - Earlier roles, education, and technology lists follow the CV.
 
-The homepage, case study, diagram, and social preview consistently use the CV's dated 2M+ product-reach figure. The previous portfolio's approximate 5 million figure has been removed. The TrueVUE case study does not interpret the CV's “after about 12 months” wording as a project-duration or time-saved metric.
+The M-Pesa summary and case study use the CV's dated 2M+ product-reach figure. The identity-check diagram illustrates the customer-to-app handoff at a conceptual level. The previous portfolio's approximate 5 million figure has been removed. The TrueVUE case study does not interpret the CV's “after about 12 months” wording as a project-duration or time-saved metric.
 
 ## Existing portfolio and product context
 
@@ -26,7 +26,7 @@ The homepage, case study, diagram, and social preview consistently use the CV's 
 
 ## Assets and CV
 
-The two original SVG diagrams summarize documented areas of work. They are explanatory illustrations, not screenshots or proprietary system specifications. Social PNGs are rendered from these SVGs. The downloadable CV is the supplied `Horacio_Come_Senior_Android_Engineer_CV.pdf`, published unchanged at `assets/horacio-come-cv.pdf`. The online CV is maintained as HTML; asset exports do not regenerate the PDF. The original DOCX is not published. Current location on the website and in structured data is limited to Portugal.
+The TrueVUE diagram compares the transaction failures with the testing outcome after the redesign. The M-Pesa diagram illustrates a single eKYC request. They are explanatory illustrations, not screenshots or proprietary system specifications. Social PNGs are rendered from these SVGs. The downloadable CV is the supplied `Horacio_Come_Senior_Android_Engineer_CV.pdf`, published unchanged at `assets/horacio-come-cv.pdf`. The online CV is maintained as HTML; asset exports do not regenerate the PDF. The original DOCX is not published. Current location on the website and in structured data is limited to Portugal.
 
 ## Updating content
 
